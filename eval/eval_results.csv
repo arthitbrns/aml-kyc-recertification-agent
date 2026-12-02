@@ -1,0 +1,7 @@
+﻿Document,System,TP,FP,FN,Precision,Recall,F1,Grounding_Verified_%,Latency_sec,Tokens,Cost_USD
+BBL 56-1 One Report.pdf,Baseline (Single LLM),5,0,2,1.0,0.714,0.833,0.0,4.06,4672,0.00078
+BBL 56-1 One Report.pdf,LangGraph Hybrid Agent,4,1,2,0.8,0.667,0.727,100.0,4.6,95167,0.01447
+KBANK 56-1 One Report.pdf,Baseline (Single LLM),4,0,3,1.0,0.571,0.727,0.0,2.86,10499,0.00164
+KBANK 56-1 One Report.pdf,LangGraph Hybrid Agent,0,0,7,0.0,0.0,0.0,0.0,5.18,100352,0.01517
+SCBX 56-1 One Report.pdf,Baseline (Single LLM),2,0,5,1.0,0.286,0.444,0.0,4.39,4310,0.00077
+SCBX 56-1 One Report.pdf,LangGraph Hybrid Agent,2,2,3,0.5,0.4,0.444,75.0,6.56,108977,0.01659

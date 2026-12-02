@@ -1,0 +1,29 @@
+{
+  "BBL 56-1 One Report.pdf": {
+    "legal_name": ["กรุงเทพ", "bangkok bank"],
+    "country_of_incorporation": ["ไทย", "thailand"],
+    "primary_regulator": ["ธนาคารแห่งประเทศไทย", "bank of thailand", "bot"],
+    "aml_policy": ["ฟอกเงิน", "aml", "ปปง", "anti-money laundering"],
+    "sanctions_compliance": ["คว่ำบาตร", "sanction", "ofac"],
+    "fatf_or_wolfsberg": ["fatf", "wolfsberg"],
+    "key_executives": ["ชาติศิริ", "chartsiri", "พรเทพ", "pornthep"]
+  },
+  "KBANK 56-1 One Report.pdf": {
+    "legal_name": ["กสิกรไทย", "kasikornbank"],
+    "country_of_incorporation": ["ไทย", "thailand"],
+    "primary_regulator": ["ธนาคารแห่งประเทศไทย", "bank of thailand", "bot"],
+    "aml_policy": ["ฟอกเงิน", "aml", "ปปง", "anti-money laundering"],
+    "sanctions_compliance": ["คว่ำบาตร", "sanction", "ofac"],
+    "fatf_or_wolfsberg": ["fatf", "wolfsberg"],
+    "key_executives": ["ขัตติยา", "kattiya", "กอบกาญจน์", "kobkarn"]
+  },
+  "SCBX 56-1 One Report.pdf": {
+    "legal_name": ["เอสซีบี เอกซ์", "scbx", "scb x", "ไทยพาณิชย์"],
+    "country_of_incorporation": ["ไทย", "thailand"],
+    "primary_regulator": ["ธนาคารแห่งประเทศไทย", "bank of thailand", "bot"],
+    "aml_policy": ["ฟอกเงิน", "aml", "ปปง", "anti-money laundering"],
+    "sanctions_compliance": ["คว่ำบาตร", "sanction", "ofac"],
+    "fatf_or_wolfsberg": ["fatf", "wolfsberg"],
+    "key_executives": ["อาทิตย์", "arthid", "วิชิต", "vichit"]
+  }
+}
