@@ -3,7 +3,7 @@
 An Enterprise Document Intelligence & Compliance Suite built with **LangGraph**, **Pydantic**, **PyMuPDF**, **Vision LLM (`gpt-4o-mini`)**, **Web Search LLM (`perplexity/sonar`)**, and **Streamlit** to automate Annual AML/KYC Recertification for Financial Institutions (Correspondent Banking).
 
 > **Author:** Arthit Buranasing  
-> **Demo Video:** *(Add your YouTube / Google Drive link here)*
+> **Demo Video:** *https://www.youtube.com/watch?v=Y0CWCxRnadU*
 
 ---
 
