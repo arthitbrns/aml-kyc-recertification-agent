@@ -87,3 +87,18 @@ Evaluated on 3 public Thai bank 56-1 One Reports (`BBL`, `KBANK`, `SCBX`) using 
 │   └── eval_results.csv    # Recorded benchmark results (BBL, KBANK, SCBX)
 └── data/
     └── sample_pdfs/        # Public Thai bank 56-1 One Reports
+
+```
+    # 1. Setup environment
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+pip install -r requirements.txt
+cp .env.example .env  # Add your OPENROUTER_API_KEY
+
+# 2. Launch Streamlit app
+streamlit run app.py
+
+# 3. (Optional) Run evaluation benchmark
+python -m eval.evaluate
+
+```
